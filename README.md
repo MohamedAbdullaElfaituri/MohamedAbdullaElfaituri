@@ -22,10 +22,6 @@ I’m a software developer focused on building modern, practical, and user-frien
 
 ## Projects
 
-### [VMShop](https://vrmshop.me) (Currently Building)
-A full-stack shopping application focused on delivering a modern user experience with a clean UI, scalable architecture, and real-world business logic.
-*   **Tech Stack:** Flutter, Dart, Python, Firebase, MySQL
-
 ### Wayn Benzina
 A practical application focused on clean development workflows and solid implementation techniques.
 
