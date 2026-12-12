@@ -19,16 +19,3 @@ I’m a software developer focused on building modern, practical, and user-frien
 *   **Tools & Platforms:** Git, GitHub, VS Code
 
 ---
-
-## Projects
-
-### Wayn Benzina
-A practical application focused on clean development workflows and solid implementation techniques.
-
-### TTrans
-A project developed to improve real-world problem-solving skills and software architecture decisions.
-
-### YOLO Waste Detection
-A computer vision project utilizing object detection concepts for waste identification and automation scenarios.
-
----
